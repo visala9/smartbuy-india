@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover useful products, compare popular picks and explore shopping guides across electronics, home, beauty, fashion and more.">
+  <meta name="theme-color" content="#131921">
+  <title>SmartBuy India | Discover. Compare. Shop Smarter.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Smart picks for everyday life <span>·</span> Independent product discovery</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SmartBuy India home"><span class="brand-mark">S</span><span>smartbuy<span class="brand-accent">india</span></span></a>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr-only" for="searchInput">Search products</label>
+      <input id="searchInput" type="search" placeholder="Search products, categories and guides…" autocomplete="off">
+      <button aria-label="Search" type="submit">⌕</button>
+    </form>
+    <nav class="header-links" aria-label="Main navigation">
+      <a href="#deals">Featured picks</a>
+      <a href="#guides">Buying guides</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <nav class="category-nav" aria-label="Product categories" id="categoryNav">
+    <button class="category-link active" data-category="All">All products</button>
+    <button class="category-link" data-category="Electronics">Electronics</button>
+    <button class="category-link" data-category="Home & Kitchen">Home & Kitchen</button>
+    <button class="category-link" data-category="Beauty">Beauty</button>
+    <button class="category-link" data-category="Fashion">Fashion</button>
+    <button class="category-link" data-category="Home & Living">Home & Living</button>
+    <button class="category-link" data-category="Baby & Kids">Baby & Kids</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE SMARTER WAY TO SHOP</p>
+        <h1>Good finds.<br><span>Better decisions.</span></h1>
+        <p class="hero-text">Explore useful products, compare popular options and find ideas worth considering — all in one place.</p>
+        <a class="primary-button" href="#deals">Explore featured picks <span>→</span></a>
+        <p class="hero-note">Independent recommendations. You choose where to buy.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-tile tile-one"><span>🎧</span><small>Tech finds</small></div>
+        <div class="hero-tile tile-two"><span>🏡</span><small>Home essentials</small></div>
+        <div class="hero-tile tile-three"><span>✨</span><small>Everyday picks</small></div>
+        <div class="hero-center">SB<span>+</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Shopping values">
+      <div><span>🔎</span><strong>Easy discovery</strong><small>Find products by category</small></div>
+      <div><span>⚖️</span><strong>Compare thoughtfully</strong><small>Review features before buying</small></div>
+      <div><span>🔗</span><strong>Shop at Amazon.in</strong><small>Purchase on the retailer's site</small></div>
+    </section>
+
+    <section class="section" id="deals">
+      <div class="section-heading">
+        <div><p class="eyebrow">HANDPICKED CATEGORIES</p><h2>Explore popular picks</h2><p class="muted">A starter collection across everyday shopping categories.</p></div>
+        <label class="sort-control">Sort by
+          <select id="sortSelect"><option value="featured">Featured</option><option value="az">Name: A–Z</option><option value="za">Name: Z–A</option></select>
+        </label>
+      </div>
+      <div class="filter-summary"><span id="resultCount">Showing all picks</span><button id="clearFilters" class="text-button">Clear filters</button></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><div>🛍️</div><h3>No matching picks yet</h3><p>Try another search term or category.</p><button class="secondary-button" id="resetSearch">Show all products</button></div>
+    </section>
+
+    <section class="guide-band" id="guides">
+      <div><p class="eyebrow">BUY WITH CONFIDENCE</p><h2>A little research goes a long way.</h2><p>Use our quick checklist before choosing a product. Check dimensions, warranty, return terms, seller details and recent customer feedback.</p></div>
+      <div class="guide-points"><div><b>01</b><span>Know what you need</span></div><div><b>02</b><span>Compare key features</span></div><div><b>03</b><span>Check current price & reviews</span></div></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <p class="eyebrow">ABOUT SMARTBUY INDIA</p><h2>Useful recommendations, without the noise.</h2>
+      <p class="about-copy">SmartBuy India is an independent product-discovery website. We help visitors explore product ideas and navigate to retailer listings. Product availability, specifications, prices, delivery and seller terms can change; always confirm the latest details on Amazon.in before ordering.</p>
+      <div class="disclosure"><strong>Affiliate disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. If you use an affiliate link on this website and make a qualifying purchase, we may earn a commission at no additional cost to you.</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>smartbuy<span class="brand-accent">india</span></span></a>
+    <div class="footer-links"><a href="#about">About</a><a href="privacy.html">Privacy policy</a><a href="disclosure.html">Affiliate disclosure</a></div>
+    <p>© <span id="year"></span> SmartBuy India. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    <p class="footer-small">This website is independently operated and is not owned by, sponsored by, or officially affiliated with Amazon.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
